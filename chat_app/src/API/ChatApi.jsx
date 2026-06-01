@@ -11,7 +11,7 @@ const getBotReply = async (userText) =>{
             
 
             body: JSON.stringify({
-                model:"baidu/cobuddy:free",
+                model:"liquid/lfm-2.5-1.2b-instruct:free",
 
                 messages : [
                     {
@@ -29,7 +29,7 @@ const getBotReply = async (userText) =>{
 
     }catch(error){
             console.log("API error:" , error)
-            return "Sorry for the trouble"
+            return "The free AI model you were using is busy or renamed , check console for error"
     }
 
 }
